@@ -2,6 +2,8 @@
 
 **AI-augmented financial reconciliation — built for the close, designed for the audit.**
 
+The story behind it, with screenshots on synthetic data: **[jaredcarollo.com/projects/recon-ai](https://jaredcarollo.com/projects/recon-ai)**
+
 ---
 
 ## The Problem
@@ -95,9 +97,9 @@ The audit package is complete by design — an examiner can reconstruct every de
 
 ## Status
 
-**Proof of concept — actively developed.** The full reconciliation pipeline is implemented and tested end-to-end. Currently private; productionization (persistent storage, multi-tenancy, auth) is the next phase.
+**Proof of concept — actively developed.** The full reconciliation pipeline is implemented and tested end-to-end. Productionization (persistent storage, multi-tenancy, auth) is the next phase.
 
-- 825 passing tests across 12 pipeline phases
+- 880 passing tests across 12 pipeline phases
 - Full pipeline: upload → profile → preprocess → match → review → export
 - Export outputs: matched results, residuals, rejections, override log, full audit trail (CSV + PDF)
 

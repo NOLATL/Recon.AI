@@ -107,7 +107,8 @@ The audit package is complete by design — an examiner can reconstruct every de
 
 ## Screenshots
 
-> *Coming soon — UI screenshots and a walkthrough video.*
+Screenshots of every step, from upload to the audit package, are on the project page:
+[jaredcarollo.com/projects/recon-ai](https://jaredcarollo.com/projects/recon-ai).
 
 ---
 

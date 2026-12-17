@@ -137,7 +137,7 @@ class NormalizationEntry:
     matched_to: Optional[str]       # original Subledger vendor that was matched (or None)
     match_source: str               # "preprocessing" | "nlp" | "ai"
     similarity_score: Optional[float]       # 0.0–1.0, nlp tier only
-    ai_confidence_score: Optional[float]    # placeholder, ai tier only
+    ai_confidence_score: Optional[float]    # model confidence, ai tier only
     vendor_normalized_key: str = ""  # actual Vendor_Normalized written to the DataFrame
 
     def to_dict(self) -> dict:

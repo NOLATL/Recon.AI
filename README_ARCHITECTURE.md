@@ -56,7 +56,7 @@ transitions.
 -   Runs as a Docker Compose stack on a self-hosted machine, private network only (hosted on Azure, then Railway, until 2026-11)
 -   Backend → `api` (Docker container)
 -   Frontend → `customer-ui` (static bundle served by Caddy). The old admin UI was retired 2026-11-07.
--   Storage (Phase 2+) → Postgres or a volume
+-   Storage → in-memory session store in the API process (`src/core/runtime_manager.py`); sessions don't survive a restart
 -   See DEPLOY.md
 
 ------------------------------------------------------------------------

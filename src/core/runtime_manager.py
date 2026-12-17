@@ -29,8 +29,9 @@ from src.core.snapshot import list_snapshots, get_snapshot
 
 
 # ---------------------------------------------------------------------------
-# In-memory backing store (MVP)
-# Swap these three methods for Redis/DB calls in Phase 2.
+# In-memory backing store: sessions live for the life of the API process.
+# These three methods are the only place a database would plug in, if sessions ever
+# need to survive a restart.
 # ---------------------------------------------------------------------------
 
 _runtime_store: Dict[str, dict] = {}

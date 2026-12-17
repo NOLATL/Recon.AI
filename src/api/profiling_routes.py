@@ -7,7 +7,7 @@ Flow:
      - If already PROFILED → specific 409 "no recomputation" message
      - Any other wrong state → generic 409
   3. Run deterministic profiling on runtime["raw_data"]
-  4. Generate narrative (deterministic stub)
+  4. Generate narrative (OpenAI, with a deterministic template fallback)
   5. Write profiling + narrative to runtime["profiling"] (before snapshot)
   6. Advance state to PROFILED (snapshot fires automatically inside transition)
   7. Return metrics + narrative + snapshot info
@@ -166,7 +166,7 @@ def run_profile(session_id: str):
 
     metrics_dict = result.to_dict()
 
-    # --- Generate narrative (deterministic stub) ---
+    # --- Generate narrative (OpenAI, with a deterministic template fallback) ---
     narrative = generate_narrative(metrics_dict)
 
     # --- Write profiling data BEFORE state advance ---

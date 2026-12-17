@@ -25,10 +25,12 @@ Three-tier cascade:
     RapidFuzz returns 0–100; threshold is stored as 0.0–1.0 → compare score ≥ threshold * 100.
     Tag: match_source = "nlp", similarity_score stored as 0.0–1.0
 
-  Tier 3 — AI residual stub
-    Applied to GL vendors not resolved in Tier 1 or Tier 2.
-    No API call yet — placeholder for future AI disambiguation.
-    Tag: match_source = "ai", ai_confidence_score = None
+  Tier 3 — AI vendor resolution
+    Applied to GL vendors not resolved in Tier 1 or Tier 2. OpenAI picks the closest
+    subledger vendor; a match is accepted only if it is an exact member of the subledger
+    vendor list and meets _AI_MATCH_THRESHOLD. Falls back to unmatched if no API key is
+    set or a call fails.
+    Tag: match_source = "ai", ai_confidence_score = model confidence (0.0 when unmatched)
 
 Output contract:
   - vendor_normalization_map: one NormalizationEntry per unique GL vendor_name

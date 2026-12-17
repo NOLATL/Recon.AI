@@ -26,7 +26,7 @@ class NormalizationSummary(BaseModel):
     total_unique_gl_vendors: int
     tier1_count:             int     # resolved by deterministic preprocessing
     tier2_count:             int     # resolved by NLP fuzzy matching
-    tier3_count:             int     # unresolved — AI stub
+    tier3_count:             int     # sent to AI vendor resolution
     threshold_used:          float   # nlp_threshold value used (0.0–1.0)
     alias_version:           str     # version tag of the alias configuration
 

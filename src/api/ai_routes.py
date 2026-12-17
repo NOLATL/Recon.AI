@@ -127,7 +127,7 @@ def run_ai_suggested(session_id: str):
     ai_model       = config.get("ai_model") or DEFAULT_AI_MODEL
     prompt_version = DEFAULT_PROMPT_VERSION
 
-    # --- Run AI matching (pure stub — advisory only, no residual mutation) ---
+    # --- Run AI matching (advisory only: suggestions for review, no residual mutation) ---
     try:
         result = run_ai_matching(
             residual_gl=    gl_pool,
